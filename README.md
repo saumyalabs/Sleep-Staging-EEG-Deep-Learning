@@ -7,7 +7,6 @@ Automatic sleep staging from EEG using deep learning (LSTM) — classifies Wake,
 **Author:** Saumya — MSc Bioinformatics
 **Dataset:** Sleep-EDF, PhysioNet (Open Dataset)
 **Tools:** Python, MNE-Python, Scikit-learn, LSTM (TensorFlow/Keras)
-**Status:** In Progress — Day 1: Data Exploration Done
 
 ---
 
