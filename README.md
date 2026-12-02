@@ -135,3 +135,9 @@ Full step-by-step pipeline is in [PIPELINE.md](./PIPELINE.md).
 - Sequence models (HMM, CRF, LSTM on features) that learn transition rules: Wake → N1 → N2 → N3 → REM
 - Domain adaptation / subject-invariant representations to reduce subject bias
 - Link sleep features (low REM, fragmented sleep) to depression risk prediction
+
+## 11. References
+
+- Sleep-EDF Database: Kemp et al., PhysioNet
+- MNE-Python: Gramfort et al.
+- Hjorth Parameters: Hjorth (1970)
